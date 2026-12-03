@@ -1,0 +1,182 @@
+[
+  {
+    "part": "base",
+    "output": "stl\\base.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "feeder",
+    "output": "stl\\feeder.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "gate",
+    "output": "stl\\gate.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "splice",
+    "output": "stl\\splice.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "core_guides",
+    "output": "stl\\core_guides.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "fit_coupon",
+    "output": "stl\\fit_coupon.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "collection_cup",
+    "output": "stl\\collection_cup.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "alignment_pins",
+    "output": "stl\\alignment_pins.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "main_lid2d",
+    "output": "templates\\main_lid2d.svg",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "feeder_lid2d",
+    "output": "templates\\feeder_lid2d.svg",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "base",
+    "output": "renders\\base_top.png",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "base",
+    "output": "renders\\base_isometric.png",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "assembly",
+    "output": "renders\\assembly.png",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "fit_coupon",
+    "output": "renders\\fit_coupon.png",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "feeder",
+    "output": "renders\\feeder.png",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "drive_cheek",
+    "output": "stl\\drive_cheek.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "support_cheek",
+    "output": "stl\\support_cheek.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "motor_mount_plate",
+    "output": "stl\\motor_mount_plate.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "mounts_preview",
+    "output": "renders\\mounts_preview.png",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "servo_gate_bracket",
+    "output": "stl\\servo_gate_bracket.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "return_inlet_cap",
+    "output": "stl\\return_inlet_cap.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "outlet_receiver",
+    "output": "stl\\outlet_receiver.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "outlet_receiver_lid",
+    "output": "stl\\outlet_receiver_lid.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "gate_guide_cap",
+    "output": "stl\\gate_guide_cap.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "outlet_mount_bridge",
+    "output": "stl\\outlet_mount_bridge.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "gate_preview",
+    "output": "renders\\gate_closed.png",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "gate_preview",
+    "output": "renders\\gate_open.png",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "receiver_preview",
+    "output": "renders\\receiver_underside.png",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "dummy_plug",
+    "output": "stl\\dummy_plug.stl",
+    "ok": true,
+    "returncode": 0
+  },
+  {
+    "part": "core_guide",
+    "output": "stl\\core_guide.stl",
+    "ok": true,
+    "returncode": 0
+  }
+]

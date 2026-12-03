@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Local recordings and generated media. These files are copied here but are too
+# large for a normal GitHub source repository.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.heic
+*.zip
+CV/results/
+CV/uploads/
+CV/phone_captures/
+CV/processed-trial-clips/
+Data/captures/
+Research-Console/control_app/trial_logs/
+Research-Console/control_app/phone_screen_check*.png
+Research-Console/logs/
+Research-Console/renders/
+Simulation-Model/outputs/
+.release-build/
+Releases/
+Data/output/
+Data/tmp/
+
+# Device-specific settings are made on the machine that runs the rig.
+Research-Console/control_app/phone_capture_config.json
+Research-Console/control_app/feed_settings.json

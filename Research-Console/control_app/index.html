@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magneto-Grid | Research Console</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark"><span></span></div><div><b>MAGNETO<span>GRID</span></b><small>MY RESEARCH SETUP</small></div></div>
+      <div class="sidebar-label">PAGES</div>
+      <nav aria-label="Main menu">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◈</span> Overview <span class="nav-key">01</span></button>
+        <button class="nav-item" data-view="calibration"><span class="nav-icon">⌖</span> Calibration <span class="nav-key">02</span></button>
+        <button class="nav-item" data-view="manual"><span class="nav-icon">↗</span> Manual motion <span class="nav-key">03</span></button>
+        <button class="nav-item" data-view="gate"><span class="nav-icon">◇</span> Feeder gate <span class="nav-key">04</span></button>
+        <button class="nav-item" data-view="trials"><span class="nav-icon">◉</span> Automated trials <span class="nav-key">05</span></button>
+        <button class="nav-item" data-view="video"><span class="nav-icon">▣</span> Video analysis <span class="nav-key">06</span></button>
+        <button class="nav-item" data-view="results"><span class="nav-icon">▤</span> Results <span class="nav-key">07</span></button>
+        <button class="nav-item" data-view="predictive"><span class="nav-icon">◌</span> Predictive model <span class="nav-key">08</span></button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-note"><span class="mini-led"></span><div><b>BOARD CONNECTED HERE</b><p>Choose the board's COM port above to move the rig and run trials.</p></div></div>
+      <div class="sidebar-foot">MAGNETO-GRID <span>•</span> PROTOTYPE CONSOLE</div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div><div class="eyebrow">MAGNETO-GRID / MY EXPERIMENT</div><h1>Research console<span class="accent-dot">.</span></h1></div>
+        <div class="top-status"><span id="link-dot" class="status-dot"></span><span id="link-state">DISCONNECTED</span><span class="top-divider"></span><span id="zero-state">ZERO UNKNOWN</span></div>
+      </header>
+
+      <section class="connection-card panel" aria-label="Serial connection">
+        <div class="connection-copy"><div class="section-kicker">CONNECT THE MOTION BOARD</div><strong>ATmega 1284P</strong><p>Select the motion board's COM port. Connecting may reset its position reference.</p></div>
+        <div class="connection-controls"><label for="port-select">SERIAL PORT</label><div class="port-row"><select id="port-select"><option value="">Scanning ports…</option></select><button id="refresh-ports" class="icon-button" title="Refresh ports" aria-label="Refresh ports">⟳</button></div></div>
+        <button id="connect-button" class="button button-primary">Connect board <span>↗</span></button>
+        <button id="disconnect-button" class="button button-muted" disabled>Disconnect</button>
+      </section>
+
+      <section id="overview" class="view active">
+        <div class="overview-grid">
+          <div class="panel telemetry-panel">
+            <div class="panel-heading"><div><div class="section-kicker">CHASSIS POSITION</div><h2>Platform orientation</h2></div><span id="motion-pill" class="pill">IDLE</span></div>
+            <div class="orientation-stage">
+              <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+              <div class="axis-line"></div>
+              <div class="tilt-rig" id="tilt-rig"><span class="rig-label">MAGNETO GRID</span><span class="rig-node"></span></div>
+              <div class="axis-pivot"></div>
+              <div class="angle-readout"><span>BOARD READING</span><strong id="angle-main">—</strong><small>DEGREES</small></div>
+              <div class="stage-corner stage-tl">Y+ <i></i> AXIS</div><div class="stage-corner stage-br">ROTATION PLANE / X</div>
+            </div>
+            <div class="telemetry-footer"><div><span>CURRENT ANGLE</span><b id="current-angle">—</b></div><div><span>TARGET ANGLE</span><b id="target-angle">—</b></div><div><span>SPEED</span><b id="speed-overview">—</b></div><div><span>REFERENCE</span><b id="reference-overview">UNSET</b></div></div>
+          </div>
+
+          <div class="right-stack">
+            <div class="panel action-panel"><div class="section-kicker">QUICK CONTROLS</div><h2>Trial controls</h2><p>Move to preset positions or switch the feeder and electromagnet.</p>
+              <div class="shortcut"><div><span class="shortcut-icon">⌂</span><div><b>Home position</b><small>Return to 0° horizontal</small></div></div><button class="button button-outline" data-action="home" data-requires="zero">GO TO 0°</button></div>
+              <div class="shortcut"><div><span class="shortcut-icon aqua">↗</span><div><b>Trial tilt</b><small>Move to +25°</small></div></div><button class="button button-outline aqua" data-action="tilt25" data-requires="zero">GO TO 25°</button></div>
+              <div class="shortcut"><div><span class="shortcut-icon">↶</span><div><b>Reverse tilt</b><small>Move to −40°</small></div></div><button class="button button-outline" data-action="move" data-value="-40" data-requires="zero">GO TO −40°</button></div>
+              <div class="shortcut"><div><span class="shortcut-icon aqua">◇</span><div><b>Feeder gate</b><small>Open 0° / Closed 43°</small></div></div><button id="gate-toggle" class="button button-outline aqua" data-action="gate_toggle" data-requires="ready">TOGGLE GATE</button></div>
+              <div class="shortcut"><div><span class="shortcut-icon aqua">↕</span><div><b>Feed balls</b><small id="feed-range-summary">Pulse 23°–26° until stopped</small></div></div><button id="feed-button" class="button button-outline aqua" data-action="gate_feed" data-requires="ready">PULSE FEED</button></div>
+              <div class="shortcut"><div><span class="shortcut-icon aqua">◉</span><div><b>Electromagnet</b><small>Manual ON / OFF</small></div></div><button id="magnet-toggle" class="button button-outline aqua" data-action="magnet_toggle" data-requires="ready">TURN ON</button></div>
+              <button class="button button-danger full" data-action="stop" data-requires="ready">■ &nbsp; STOP MOTION</button></div>
+            <div class="panel gate-mini"><div class="section-kicker">FEEDER GATE</div><div class="gate-mini-row"><div><h2 id="gate-mini-title">Gate unknown</h2><p>Open 0° / Closed 43°</p></div><div class="gate-symbol" id="gate-symbol"><span></span><span></span></div></div><button class="text-link" data-view="gate">Open gate controls <span>↗</span></button></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="calibration" class="view">
+        <div class="view-heading"><div><div class="section-kicker">BEFORE A TRIAL</div><h2>Define horizontal zero</h2><p>Use small jogs until the physical chassis is level, then record that position as 0°.</p></div><div class="heading-tag">REFERENCE REQUIRED AFTER RESET</div></div>
+        <div class="two-column">
+          <div class="panel control-panel"><div class="panel-heading"><h3>Alignment jog</h3><span class="pill subdued">LIVE MOTOR</span></div><div class="cal-visual"><div class="cal-horizon"></div><div class="cal-rig" id="cal-rig"></div><div class="cal-center"></div></div><div class="cal-offset">Jog offset <strong id="cal-offset">—</strong></div><div class="jog-group"><span>NEGATIVE / REVERSE</span><div><button class="button jog" data-action="cal_jog" data-value="-5" data-requires="cal">−5°</button><button class="button jog" data-action="cal_jog" data-value="-2" data-requires="cal">−2°</button><button class="button jog" data-action="cal_jog" data-value="-0.5" data-requires="cal">−0.5°</button></div></div><div class="jog-group"><span>POSITIVE / FORWARD</span><div><button class="button jog" data-action="cal_jog" data-value="0.5" data-requires="cal">+0.5°</button><button class="button jog" data-action="cal_jog" data-value="2" data-requires="cal">+2°</button><button class="button jog" data-action="cal_jog" data-value="5" data-requires="cal">+5°</button></div></div><div class="control-actions"><button class="button button-primary" data-action="zero" data-requires="cal-still">Set horizontal zero</button><button class="button button-muted" data-action="stop" data-requires="ready">Stop</button></div></div>
+          <div class="panel steps-panel"><div class="section-kicker">HOW I SET ZERO</div><h3>Reference sequence</h3><ol><li><span>01</span><div>Connect to the board and wait for live status.</div></li><li><span>02</span><div>Jog in small increments while watching the physical tilt.</div></li><li><span>03</span><div>Check horizontal with an inclinometer or spirit level.</div></li><li><span>04</span><div>When motion stops, select <b>Set horizontal zero</b>.</div></li></ol><div class="info-box"><b>Existing reference?</b><p>Clear it to start another level calibration. The board will stop moving before it discards the old angle.</p><button class="button button-outline" data-action="recalibrate" data-requires="zero">Start recalibration</button></div></div>
+        </div>
+      </section>
+
+      <section id="manual" class="view">
+        <div class="view-heading"><div><div class="section-kicker">MANUAL / POSITION & RATE</div><h2>Direct motion control</h2><p>Set an angle within the mechanical travel range. Negative values reverse the rotation.</p></div><div class="heading-tag">RANGE −40° TO +40°</div></div>
+        <div class="two-column">
+          <div class="panel control-panel"><div class="section-kicker">POSITION TARGET</div><div class="angle-entry"><input type="number" id="angle-input" min="-40" max="40" step="1" value="0"><span>DEGREES</span></div><input type="range" id="angle-slider" min="-40" max="40" step="1" value="0"><div class="range-ends"><span>−40°</span><span>0°</span><span>+40°</span></div><div class="manual-actions"><button class="button button-primary" id="move-button" data-requires="zero">Move to target <span>↗</span></button><button class="button button-danger" data-action="stop" data-requires="ready">Stop motion</button></div><div class="mini-note">Shown angles are calculated from commanded motor steps. Verify with a level if the motor slips.</div></div>
+          <div class="panel control-panel"><div class="section-kicker">MOTION RATE</div><div class="speed-heading"><h3>Stepper speed</h3><strong id="speed-value">100%</strong></div><input type="range" id="speed-slider" min="1" max="100" step="1" value="100"><div class="range-ends"><span>1% / FINE</span><span>100% / 12° PER SEC</span></div><button class="button button-outline full" id="apply-speed" data-requires="ready">Apply speed</button><div class="info-box compact"><b>Controlled movement</b><p>The firmware eases the beginning and end of each move. Speed changes apply to subsequent steps.</p></div></div>
+        </div>
+      </section>
+
+      <section id="gate" class="view">
+        <div class="view-heading"><div><div class="section-kicker">ACTUATOR / FEEDER</div><h2>Gate control</h2><p>Command the SG90 servo between your measured open and closed positions.</p></div><div class="heading-tag">SERVO / Z-MIN SIGNAL PC4</div></div>
+        <div class="two-column">
+            <div class="panel gate-panel"><div class="gate-large"><div class="gate-tracks"><span></span><span></span><div id="gate-blade" class="gate-blade"></div></div></div><div class="gate-state-row"><div><span>COMMANDED STATE</span><b id="gate-state">—</b></div><div><span>ANGLE</span><b id="gate-angle">—</b></div><div><span>SERVO SIGNAL</span><b id="servo-output">—</b></div></div><div class="gate-buttons"><button class="button button-primary" data-action="gate_open" data-requires="ready">Open gate <small>0°</small></button><button class="button button-outline" data-action="gate_close" data-requires="ready">Close gate <small>43°</small></button></div><div class="gate-slider"><div class="speed-heading"><h3>Manual servo angle</h3><strong id="gate-slider-value">43°</strong></div><input id="gate-slider" type="range" min="0" max="43" step="1" value="43" aria-label="Manual feeder gate servo angle"><div class="range-ends"><span>0° / OPEN</span><span>43° / CLOSED</span></div><p class="video-help">Release the slider to command the selected angle.</p><h3>Quick Actions pulse</h3><div class="trial-count-row"><label>LOW ANGLE <input id="feed-low-angle" type="number" min="0" max="42" step="1" value="23"></label><label>HIGH ANGLE <input id="feed-high-angle" type="number" min="1" max="43" step="1" value="26"></label></div><p class="video-help">Quick Actions Feed alternates these angles every 0.12 s. Press it again to stop and close the gate.</p><h3>Automated trial pulse</h3><div class="trial-count-row"><label>LOW ANGLE <input id="trial-feed-low-angle" type="number" min="0" max="42" step="1" value="23"></label><label>HIGH ANGLE <input id="trial-feed-high-angle" type="number" min="1" max="43" step="1" value="26"></label></div><p class="video-help">The ATmega uses these angles for a 3 s feed in both baseline and magnet trials.</p><button id="save-feed-angles" class="button button-outline" type="button">Save feed angles</button></div></div>
+          <div class="panel steps-panel"><div class="section-kicker">SERVO CONNECTION</div><h3>Signal and power</h3><div class="wire-row"><i class="wire orange"></i><div><b>Signal</b><span>SG90 orange/yellow → Z-MIN signal contact (PC4)</span></div></div><div class="wire-row"><i class="wire red"></i><div><b>Power</b><span>SG90 red → external regulated 5 V</span></div></div><div class="wire-row"><i class="wire brown"></i><div><b>Ground</b><span>SG90 brown/black → supply GND and board GND</span></div></div><div class="info-box"><b>First movement</b><p>Test with the horn disconnected from the printed gate. The 0° and 43° commands are targets; this setup has no gate-position feedback.</p></div></div>
+        </div>
+        <div class="panel research-panel"><div class="panel-heading"><div><div class="section-kicker">ELECTROMAGNET / Y-STOP PC3</div><h3>Manual relay control</h3></div><span id="magnet-state" class="pill subdued">OFFLINE</span></div><p class="research-copy">Y-stop signal LOW energizes your active-low relay; HIGH releases it. The coil uses its separate supply. The relay stays on until you press OFF or STOP. Startup sets it OFF.</p><div class="calibration-controls"><button id="magnet-on" class="button button-primary" data-requires="ready">Magnet ON</button><button id="magnet-off" class="button button-outline" data-requires="ready">Magnet OFF</button></div><p class="research-copy">The state shows what the controller commanded. It cannot confirm that the relay switched or that the ball is held.</p></div>
+      </section>
+
+      <section id="trials" class="view">
+        <div class="view-heading"><div><div class="section-kicker">RUN A TRIAL</div><h2>Run a 25° trial</h2><p>Connect the phone by USB to record a trial, copy the video to this PC, and analyze it.</p></div><div class="heading-tag">TILT → RECORD → RELEASE</div></div>
+        <div class="two-column trial-layout">
+          <div class="panel control-panel trial-setup">
+            <div class="section-kicker">BEFORE STARTING</div>
+            <h3>Trial setup</h3>
+            <div id="trial-zero-status" class="trial-check-status">Connect the board and calibrate horizontal zero.</div>
+            <label class="trial-check"><input id="trial-horizontal" type="checkbox"> I checked that the saved 0° reference is physically horizontal.</label>
+            <label class="trial-check"><input id="trial-loaded" type="checkbox"> Beads are loaded in the feeder.</label>
+            <div class="trial-count-row"><label>BEAD COUNT <input id="trial-count" type="number" min="1" max="1000000" step="1" value="160"></label><label>COUNT QUALITY <select id="trial-count-type"><option value="estimated">Estimated</option><option value="exact" selected>Counted exactly</option></select></label></div>
+            <div class="trial-mode-heading">ELECTROMAGNET SETUP</div>
+            <div class="trial-mode-row"><label><input type="radio" name="trial-magnet" value="no"> No electromagnet</label><label><input type="radio" name="trial-magnet" value="yes"> Electromagnet attached</label></div>
+            <p class="video-help">If attached, select its corridor on the baseplate below.</p>
+            <div id="trial-map-wrap" class="trial-map-wrap" hidden><div class="trial-map"><img src="/baseplate-map.jpg" alt="Photograph of the 12-corridor network with corridor numbers"><button type="button" data-corridor="1" style="--x:44.6%;--y:59.4%">1</button><button type="button" data-corridor="2" style="--x:53.8%;--y:43.1%">2</button><button type="button" data-corridor="3" style="--x:62.5%;--y:26.9%">3</button><button type="button" data-corridor="4" style="--x:53.7%;--y:75.4%">4</button><button type="button" data-corridor="5" style="--x:62.5%;--y:59.3%">5</button><button type="button" data-corridor="6" style="--x:71.2%;--y:43.1%">6</button><button type="button" data-corridor="7" style="--x:44.6%;--y:43.1%">7</button><button type="button" data-corridor="8" style="--x:53.6%;--y:26.9%">8</button><button type="button" data-corridor="9" style="--x:53.5%;--y:59.3%">9</button><button type="button" data-corridor="10" style="--x:62.5%;--y:43.1%">10</button><button type="button" data-corridor="11" style="--x:62.5%;--y:75.4%">11</button><button type="button" data-corridor="12" style="--x:71.2%;--y:59.3%">12</button></div><div id="trial-corridor-label" class="trial-selection">Select a corridor</div><label class="trial-check"><input id="trial-magnet-attached" type="checkbox"> Core and relay are attached at the selected corridor.</label></div>
+            <p class="video-help">Board status confirms commanded states only. Use the physical checks above for level, beads, and magnet placement.</p>
+            <button id="trial-start" class="button button-outline full">Start trial with manual video ↗</button>
+            <div class="phone-panel">
+              <div class="section-kicker">USB ONEPLUS CAMERA</div>
+              <p class="video-help">Set the stock Camera to 720p/120 fps Slow Motion and leave it open. Refresh the phone screen, then click the red shutter in the image once to calibrate its position. That click only saves coordinates.</p>
+              <div id="phone-status" class="video-status">Checking ADB…</div>
+              <label class="capture-folder-label">SAVE ORIGINAL MP4 FILES TO<input id="phone-save-folder" type="text" spellcheck="false" aria-label="PC recording folder"></label>
+              <button type="button" id="phone-save-folder-button" class="button button-outline">Save recording folder</button>
+              <p class="video-help">Each filename includes the trial ID, loaded bead count and count quality, magnet corridor or no-magnet mode, and tilt angle.</p>
+              <button type="button" id="phone-refresh-screen" class="button button-outline">Refresh phone screen</button>
+              <img id="phone-screen" class="phone-screen" alt="Phone camera screen for shutter selection" hidden>
+              <div id="phone-shutter" class="trial-selection">Shutter not selected</div>
+              <button type="button" id="phone-auto-trial" class="button button-primary full" disabled>Record + run trial + transfer + analyze ↗</button>
+            </div>
+          </div>
+          <div class="panel control-panel trial-progress">
+            <div class="section-kicker">WHAT IS HAPPENING</div><h3 id="trial-headline">Ready for setup</h3><p id="trial-description">The board will perform the timed sequence after setup is confirmed.</p>
+            <div id="trial-id" class="trial-id">TRIAL ID —</div>
+            <ol class="trial-phases"><li data-phase="tilting">01 <span>Tilt to +25° with gate closed</span></li><li data-phase="settling">02 <span>Wait 1 second</span></li><li data-phase="armed">03 <span>Start recording; release after 0.5 seconds</span></li><li data-phase="flowing">04 <span id="trial-feed-phase">Pulse gate 23°–26° for 3 seconds</span></li><li data-phase="complete">05 <span>Close gate, switch magnet off, stop recording</span></li></ol>
+            <div id="trial-countdown" class="trial-countdown">—</div>
+            <button id="trial-stop" class="button button-danger full" disabled>■ &nbsp; STOP TRIAL</button>
+            <button id="trial-home-after" class="button button-outline full" disabled>Return to 0° for refill</button>
+            <div id="trial-refill-status" class="trial-check-status">Complete a trial, then return to horizontal before refilling.</div>
+            <div class="feeder-confirm"><label class="trial-check"><input id="trial-feeder-empty" type="checkbox"> After the run, I checked that the feeder is empty.</label><button id="trial-confirm-feeder" class="button button-outline full" disabled>Confirm feeder empty + update analysis</button><p id="trial-feeder-status" class="video-help">Confirm after the video has transferred. This allows an outlet estimate from the loaded count and retained count.</p></div>
+            <p class="video-help">The ATmega holds the gate closed while the app starts the camera, then runs the timed feed and magnet sequence. STOP closes the gate and turns the magnet off.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="video" class="view">
+        <div class="view-heading"><div><div class="section-kicker">VIDEO ANALYSIS</div><h2>Analyze a trial video</h2><p>Choose a 120 fps video. I use it to check movement in each corridor and save a review clip and data files.</p></div><div class="heading-tag">AFTER RECORDING</div></div>
+        <div class="panel video-input-panel">
+          <div class="video-form">
+            <label>STARTING BALL COUNT <input id="video-sample-size" type="number" min="0" step="1" value="160"></label>
+            <label class="video-check"><input id="video-counted" type="checkbox"> I counted this batch exactly</label>
+            <label class="button button-primary video-picker" for="video-file">Select MP4 and analyze <span>↗</span></label>
+            <input id="video-file" type="file" accept=".mp4,video/mp4">
+          </div>
+          <p class="video-help">Leave the count empty if unknown. A number entered from memory remains an estimate; check the box only for an individually counted batch. For retained-ball analysis, the video should show an empty network before release and a still ending frame.</p>
+          <div id="video-status" class="video-status" role="status">Ready for a video.</div>
+          <div class="video-library"><label for="video-corridor-filter">CORRIDOR</label><select id="video-corridor-filter"><option value="">All corridors</option><option value="C01">C1</option><option value="C02">C2</option><option value="C03">C3</option><option value="C04">C4</option><option value="C05">C5</option><option value="C06">C6</option><option value="C07">C7</option><option value="C08">C8</option><option value="C09">C9</option><option value="C10">C10</option><option value="C11">C11</option><option value="C12">C12</option></select><label for="video-library-select">PROCESSED TRIALS · BASELINE → CLEAR → RETAINED</label><select id="video-library-select"><option value="">Latest analysis</option></select><button id="video-library-open" class="button button-outline">Open result</button><button id="video-library-delete" class="button button-outline" type="button" disabled>Move selected trial to Recycle Bin</button></div>
+        </div>
+        <div id="video-results" class="video-results" hidden></div>
+      </section>
+
+      <section id="results" class="view">
+        <div class="view-heading"><div><div class="section-kicker">MY RESULTS</div><h2>Results and analysis</h2><p>The Y-junction measurements, the 12-corridor trials, and the graphs behind my conclusions.</p></div><div class="heading-tag">TRIALS + GRAPHS</div></div>
+        <div id="research-results" class="results-layout" aria-live="polite"><p class="video-help">Loading the results pack…</p></div>
+      </section>
+
+      <section id="predictive" class="view">
+        <div class="view-heading"><div><div class="section-kicker">TRY A WHAT-IF RUN</div><h2>Predictive network model</h2><p>Change a corridor closure and watch where the balls would go in the model. These are simulated runs, separate from my recorded trials.</p></div><a class="button button-outline" href="/predictive/" target="_blank" rel="noopener">Open full screen ↗</a></div>
+        <div class="panel predictive-panel"><iframe id="predictive-frame" title="MAGNETO-GRID predictive network model" data-src="/predictive/"></iframe></div>
+      </section>
+
+      <section class="panel activity"><div class="activity-head"><div><div class="section-kicker">SYSTEM ACTIVITY</div><h3>Command log</h3></div><span id="activity-time">—</span></div><div id="event-list" class="event-list"><div class="empty-log">Connect to the motion board to begin.</div></div></section>
+      <footer>MAGNETO-GRID <span>•</span> CONTROL, VIDEO ANALYSIS AND MODEL</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
+

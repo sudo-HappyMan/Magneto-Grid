@@ -1,0 +1,53 @@
+{
+  "id": "20261120_161747_dcba",
+  "started_at": "2026-11-20T16:17:47.747570+00:00",
+  "finished_at": "2026-11-20T16:17:55.679654+00:00",
+  "state": "complete",
+  "loaded_balls": 160,
+  "count_type": "exact",
+  "magnet": true,
+  "corridor": 7,
+  "angle_deg": 25,
+  "settle_s": 1,
+  "flow_s": 3.0,
+  "magnet_hold_after_close_s": 1.5,
+  "feed_sequence": [
+    {
+      "angle_deg": 0,
+      "duration_ms": 600
+    },
+    {
+      "angle_deg": 41,
+      "duration_ms": 100
+    },
+    {
+      "angle_deg": 0,
+      "duration_ms": 600
+    },
+    {
+      "angle_deg": 41,
+      "duration_ms": 100
+    },
+    {
+      "angle_deg": 0,
+      "duration_ms": null
+    }
+  ],
+  "horizontal_checked": true,
+  "beads_loaded_confirmed": true,
+  "magnet_attached_confirmed": true,
+  "video_file": "C:\\Users\\aarus\\OneDrive\\Desktop\\Projects\\Magneto-Grid\\slow-mo captures\\automated_trials\\20261120_161747_dcba__N165_est__magnet_C7__tilt25deg.mp4",
+  "feeder_empty_verified": true,
+  "feeder_empty_verification": "experimenter confirmed feeder empty; beads collected in separate outlet pipe",
+  "video_file_original": "C:\\Users\\aarus\\OneDrive\\Desktop\\Projects\\Magneto-Grid\\magneto_grid\\cv\\phone_captures\\20261120_161747_dcba__magnet_C7.mp4",
+  "original_count_type": "estimated",
+  "loaded_balls_verified": true,
+  "loaded_count_source": "experimenter_correction_2026-11-22_all_12_corridor_trials",
+  "original_loaded_balls_verified": true,
+  "pre_correction_loaded_balls": 165,
+  "pre_correction_loaded_balls_verified": true,
+  "pre_correction_count_type": "exact",
+  "pre_correction_angle_deg": 25,
+  "pre_correction_flow_s": 3,
+  "trial_metadata_correction_source": "experimenter_correction_2026-11-22_all_12_corridor_trials"
+}

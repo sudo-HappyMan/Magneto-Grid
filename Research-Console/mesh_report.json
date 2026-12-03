@@ -1,0 +1,254 @@
+[
+  {
+    "file": "alignment_pins.stl",
+    "triangles": 472,
+    "dimensions_mm": [
+      9.95,
+      2.95,
+      10.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 2,
+    "volume_mm3": 135.03,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "base.stl",
+    "triangles": 30308,
+    "dimensions_mm": [
+      160.0,
+      174.0,
+      9.8
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 245118.92,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "collection_cup.stl",
+    "triangles": 348,
+    "dimensions_mm": [
+      60.0,
+      50.0,
+      35.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 23287.38,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "core_guides.stl",
+    "triangles": 8208,
+    "dimensions_mm": [
+      76.0,
+      38.0,
+      6.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 12,
+    "volume_mm3": 9234.06,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "drive_cheek.stl",
+    "triangles": 1380,
+    "dimensions_mm": [
+      70.0,
+      60.0,
+      22.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 29486.96,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "dummy_plug.stl",
+    "triangles": 28,
+    "dimensions_mm": [
+      6.0,
+      6.0,
+      7.5
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 115.44,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "feeder.stl",
+    "triangles": 7244,
+    "dimensions_mm": [
+      40.0,
+      152.0,
+      9.8
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 51327.2,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "fit_coupon.stl",
+    "triangles": 1768,
+    "dimensions_mm": [
+      30.0,
+      23.0,
+      9.8
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 6128.82,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "gate.stl",
+    "triangles": 360,
+    "dimensions_mm": [
+      22.0,
+      17.8,
+      2.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 565.25,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "gate_guide_cap.stl",
+    "triangles": 704,
+    "dimensions_mm": [
+      40.0,
+      24.0,
+      6.3
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 2958.19,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "motor_mount_plate.stl",
+    "triangles": 1712,
+    "dimensions_mm": [
+      64.0,
+      48.0,
+      5.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 12421.99,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "outlet_mount_bridge.stl",
+    "triangles": 1180,
+    "dimensions_mm": [
+      60.0,
+      21.0,
+      6.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 2249.86,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "outlet_receiver.stl",
+    "triangles": 1160,
+    "dimensions_mm": [
+      40.0,
+      38.0,
+      18.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 19134.98,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "outlet_receiver_lid.stl",
+    "triangles": 1808,
+    "dimensions_mm": [
+      40.0,
+      38.0,
+      15.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 7266.43,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "return_inlet_cap.stl",
+    "triangles": 1808,
+    "dimensions_mm": [
+      40.0,
+      28.0,
+      15.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 6053.62,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "servo_gate_bracket.stl",
+    "triangles": 1154,
+    "dimensions_mm": [
+      50.0,
+      26.0,
+      26.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 5622.62,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "splice.stl",
+    "triangles": 828,
+    "dimensions_mm": [
+      38.0,
+      36.0,
+      3.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 3991.33,
+    "fits_A1_mini": true
+  },
+  {
+    "file": "support_cheek.stl",
+    "triangles": 1348,
+    "dimensions_mm": [
+      70.0,
+      60.0,
+      22.0
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 31878.03,
+    "fits_A1_mini": true
+  }
+]

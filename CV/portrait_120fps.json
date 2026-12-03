@@ -1,0 +1,21 @@
+{
+  "video_size_px": [720, 1280],
+  "capture_fps": 120,
+  "plate_corners_px": [[27, 898], [66, 218], [670, 226], [692, 899]],
+  "background_samples": 33,
+  "difference_threshold": 25,
+  "motion_threshold": 15,
+  "candidate_motion_lag_frames": 4,
+  "candidate_motion_threshold": 20,
+  "candidate_motion_min_px": 10,
+  "split_dense_clusters": true,
+  "blob_area_min": 8,
+  "blob_area_max": 180,
+  "center_tolerance_px": 18,
+  "mask_end_margin_fraction": 0.12,
+  "track_max_step_px": 32,
+  "activity_threshold_fraction": 0.025,
+  "time_bin_s": 0.1,
+  "trial_metadata": {"electromagnet_used": false, "loaded_balls_estimate": 120,
+                     "loaded_balls_count_verified": false}
+}

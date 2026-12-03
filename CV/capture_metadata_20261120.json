@@ -1,0 +1,19 @@
+{
+  "note": "Experimenter correction on 2026-11-22: all recorded 12-corridor trials used exactly 160 balls at 25 degrees with a 3-second feed. Historical names and original log values are preserved as identifiers/provenance.",
+  "default_loaded_balls_estimate": 160,
+  "trial_stems": [
+    "20261119_224750__clear_network",
+    "20261120_143149__clear_network_portrait",
+    "20261120_144528__clear_network",
+    "20261120_145635__clear_network",
+    "20261120_150141__retained_clog_C7",
+    "20261120_162058__retained_clog_C8",
+    "20261120_171707__magnet_C8__retained_clog",
+    "20261120_180513__magnet_C7__retained_clog"
+  ],
+  "pre_correction_default_loaded_balls_estimate": 120,
+  "default_loaded_balls_verified": true,
+  "tilt_angle_deg": 25,
+  "feed_duration_s": 3.0,
+  "correction_source": "experimenter_correction_2026-11-22_all_12_corridor_trials"
+}

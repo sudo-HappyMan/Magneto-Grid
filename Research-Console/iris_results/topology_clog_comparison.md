@@ -1,0 +1,9 @@
+# C6 versus C7: exploratory topology and retention comparison
+
+From the printed chassis edges in `magneto_grid_v2.scad`, C6 connects N6–N8 and C7 connects N0–N1. Under an unweighted, undirected graph with all node pairs equally weighted and tied shortest paths split equally, both have **edge betweenness 0.148148**. Each lies on **50% of the 6 shortest N0-to-N8 paths**.
+
+The last-frame visual audit finds a retained group in **5/5 settled C6 trials** and **3/8 settled C7 trials**. The two-sided Fisher exact p-value is **0.075**. A four-target exact conditional test across C3, C6, C7 and C8 gives **p = 0.195**. The one-sided C6-greater-than-C7 p-value is 0.044, but that direction and pair were chosen after seeing the data, so it is not confirmatory evidence. This post hoc comparison with small samples does not establish a reliable corridor difference; the exact 95% intervals are wide. Trials with incomplete endings are excluded. The outcome is visible retention, not a measured flow rate or exact retained count.
+
+**Finding to test:** two corridors with equal simple topological betweenness may differ in clog susceptibility. Possible reasons include directed gravity flow, upstream traffic, junction geometry, core-to-bead gap, magnetic field at the contact point, and ordinary trial variability. The original [Motter–Lai overload model](https://arxiv.org/pdf/cond-mat/0301086) uses shortest-path *node* load and node capacity; this edge calculation is a simplified topology benchmark, not a direct validation or rejection of that model.
+
+The user reports a 40 mT field. The saved project contains no field calibration table for C6 and C7, so use that value as a nominal setting until the field at each patch is documented. A controlled follow-up should alternate/randomize C6 and C7 trials, use the same coil and batch, measure the local field and gap, and score settled outcomes from blinded end frames.

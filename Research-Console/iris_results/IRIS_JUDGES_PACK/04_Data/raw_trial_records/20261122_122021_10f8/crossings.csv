@@ -1,0 +1,14 @@
+frame,capture_s,segment,track_id,x_px,y_px,event
+8,0.066667,INLET,1,292.1,331.2,provisional_crossing
+151,1.258333,INLET,70,302.0,358.0,provisional_crossing
+163,1.358333,INLET,79,289.1,331.1,provisional_crossing
+193,1.608333,INLET,124,292.1,330.9,provisional_crossing
+193,1.608333,INLET,125,297.6,357.9,provisional_crossing
+211,1.758333,INLET,142,292.1,331.0,provisional_crossing
+240,2.000000,INLET,176,299.4,358.9,provisional_crossing
+407,3.391667,INLET,251,298.0,358.1,provisional_crossing
+425,3.541667,INLET,262,299.0,358.7,provisional_crossing
+431,3.591667,INLET,269,298.0,358.0,provisional_crossing
+443,3.691667,INLET,279,299.2,358.6,provisional_crossing
+455,3.791667,INLET,286,292.4,330.7,provisional_crossing
+455,3.791667,INLET,290,301.1,359.1,provisional_crossing

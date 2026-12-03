@@ -1,0 +1,7 @@
+pyserial>=3.5,<4
+numpy>=2,<3
+opencv-python>=4.10,<5
+scipy>=1.14,<2
+matplotlib>=3.9,<4
+imageio-ffmpeg>=0.6,<1
+Send2Trash>=1.8,<2

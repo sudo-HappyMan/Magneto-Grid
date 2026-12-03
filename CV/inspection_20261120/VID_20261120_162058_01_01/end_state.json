@@ -1,0 +1,238 @@
+{
+  "video": "C:\\Users\\aarus\\OneDrive\\Desktop\\Projects\\Magneto-Grid\\slow-mo captures\\VID_20261120_162058_01_01.mp4",
+  "empty_reference": "start_of_same_video",
+  "end_window_frames": 24,
+  "settled": true,
+  "initial_reference_still": true,
+  "initial_motion_fraction": 0.0,
+  "valid_reference": true,
+  "ending_motion_fraction": 0.0,
+  "reference_alignment_score": 0.97977,
+  "reference_alignment_transform": [
+    [
+      1.0,
+      -0.00015730821178294718,
+      -0.1183473989367485
+    ],
+    [
+      0.00015730821178294718,
+      1.0,
+      -0.13694199919700623
+    ]
+  ],
+  "retained_candidate_count": 22,
+  "retained_component_count": 7,
+  "retained_circle_candidate_count": 22,
+  "retained_by_corridor": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "C7": 0,
+    "C8": 22,
+    "C9": 0,
+    "C10": 0,
+    "C11": 0,
+    "C12": 0,
+    "JUNCTION": 0
+  },
+  "retained_candidates": [
+    {
+      "x_px": 510,
+      "y_px": 226,
+      "radius_px": 7,
+      "segment": "C8"
+    },
+    {
+      "x_px": 522,
+      "y_px": 228,
+      "radius_px": 7,
+      "segment": "C8"
+    },
+    {
+      "x_px": 538,
+      "y_px": 202,
+      "radius_px": 7,
+      "segment": "C8"
+    },
+    {
+      "x_px": 550,
+      "y_px": 220,
+      "radius_px": 7,
+      "segment": "C8"
+    },
+    {
+      "x_px": 584,
+      "y_px": 178,
+      "radius_px": 7,
+      "segment": "C8"
+    },
+    {
+      "x_px": 528,
+      "y_px": 222,
+      "radius_px": 7,
+      "segment": "C8"
+    },
+    {
+      "x_px": 578,
+      "y_px": 184,
+      "radius_px": 5,
+      "segment": "C8"
+    },
+    {
+      "x_px": 554,
+      "y_px": 206,
+      "radius_px": 7,
+      "segment": "C8"
+    },
+    {
+      "x_px": 568,
+      "y_px": 192,
+      "radius_px": 6,
+      "segment": "C8"
+    },
+    {
+      "x_px": 568,
+      "y_px": 176,
+      "radius_px": 6,
+      "segment": "C8"
+    },
+    {
+      "x_px": 576,
+      "y_px": 168,
+      "radius_px": 5,
+      "segment": "C8"
+    },
+    {
+      "x_px": 556,
+      "y_px": 196,
+      "radius_px": 7,
+      "segment": "C8"
+    },
+    {
+      "x_px": 530,
+      "y_px": 214,
+      "radius_px": 6,
+      "segment": "C8"
+    },
+    {
+      "x_px": 520,
+      "y_px": 216,
+      "radius_px": 5,
+      "segment": "C8"
+    },
+    {
+      "x_px": 546,
+      "y_px": 212,
+      "radius_px": 4,
+      "segment": "C8"
+    },
+    {
+      "x_px": 600,
+      "y_px": 166,
+      "radius_px": 4,
+      "segment": "C8"
+    },
+    {
+      "x_px": 562,
+      "y_px": 184,
+      "radius_px": 3,
+      "segment": "C8"
+    },
+    {
+      "x_px": 548,
+      "y_px": 186,
+      "radius_px": 5,
+      "segment": "C8"
+    },
+    {
+      "x_px": 588,
+      "y_px": 166,
+      "radius_px": 4,
+      "segment": "C8"
+    },
+    {
+      "x_px": 606,
+      "y_px": 156,
+      "radius_px": 4,
+      "segment": "C8"
+    },
+    {
+      "x_px": 540,
+      "y_px": 218,
+      "radius_px": 4,
+      "segment": "C8"
+    },
+    {
+      "x_px": 546,
+      "y_px": 198,
+      "radius_px": 4,
+      "segment": "C8"
+    }
+  ],
+  "retained_components": [
+    {
+      "x_px": 606.1,
+      "y_px": 156.0,
+      "area_px": 68,
+      "width_px": 10,
+      "height_px": 10,
+      "segment": "C8"
+    },
+    {
+      "x_px": 588.8,
+      "y_px": 165.5,
+      "area_px": 66,
+      "width_px": 9,
+      "height_px": 10,
+      "segment": "C8"
+    },
+    {
+      "x_px": 599.2,
+      "y_px": 164.9,
+      "area_px": 39,
+      "width_px": 8,
+      "height_px": 7,
+      "segment": "C8"
+    },
+    {
+      "x_px": 577.5,
+      "y_px": 168.9,
+      "area_px": 61,
+      "width_px": 9,
+      "height_px": 9,
+      "segment": "C8"
+    },
+    {
+      "x_px": 569.9,
+      "y_px": 177.3,
+      "area_px": 76,
+      "width_px": 9,
+      "height_px": 10,
+      "segment": "C8"
+    },
+    {
+      "x_px": 586.0,
+      "y_px": 176.3,
+      "area_px": 42,
+      "width_px": 7,
+      "height_px": 8,
+      "segment": "C8"
+    },
+    {
+      "x_px": 577.9,
+      "y_px": 184.6,
+      "area_px": 40,
+      "width_px": 7,
+      "height_px": 7,
+      "segment": "C8"
+    }
+  ],
+  "loaded_balls": null,
+  "loaded_balls_verified": false,
+  "outlet_balls_if_all_nonretained_exit": null,
+  "outlet_balls_if_all_nonretained_exit_is_exact": false,
+  "count_quality": "unvalidated_reference_difference_circles"
+}
