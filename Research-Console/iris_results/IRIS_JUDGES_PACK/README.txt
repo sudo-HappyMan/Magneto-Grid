@@ -1,1 +1,0 @@
-Open OPEN_ME_FIRST.html in Chrome. The presentation is 01_Presentation/deck.html. Read SHOW_THIS_ORDER.md for the exact files and words to use. The four included full-grid raw videos are representative; all 41 trial logs and crossing tables are in 04_Data, and their original video locations are listed in 04_Data/all_41_trial_sources.csv.

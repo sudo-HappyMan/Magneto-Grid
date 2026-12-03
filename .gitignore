@@ -14,21 +14,29 @@ Thumbs.db
 *.mkv
 *.heic
 *.zip
-CV/results/
-CV/uploads/
-CV/phone_captures/
-CV/processed-trial-clips/
-Data/captures/
-Research-Console/control_app/trial_logs/
-Research-Console/control_app/phone_screen_check*.png
-Research-Console/logs/
-Research-Console/renders/
+cv/results/
+
+cv/processed-trial-clips/
+results/captures/
+
+console/control_app/phone_screen_check*.png
+console/logs/
+console/renders/
 Simulation-Model/outputs/
 .release-build/
 Releases/
-Data/output/
-Data/tmp/
 
 # Device-specific settings are made on the machine that runs the rig.
-Research-Console/control_app/phone_capture_config.json
-Research-Console/control_app/feed_settings.json
+/research console/control_app/phone_capture_config.json
+/research console/control_app/feed_settings.json
+/research console/control_app/phone_screen_check*.png
+
+/temp guides and instructions/
+/results/video/
+/results/clips/
+/results/examples/**/*.mp4
+
+# Local trial logs; the published clips ship with the console.
+/results/trial-logs/
+!/results/published/processed_trial_clips/*.mp4
+!/results/published/visual_evidence/*.mp4

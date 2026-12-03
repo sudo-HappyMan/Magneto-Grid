@@ -1,0 +1,27 @@
+trial_id,condition,provenance,ending,C1_crossings,C7_crossings,C1_plus_C7_crossings,C1_share,loaded_balls,tilt_deg,feed_duration_s,crossings_csv
+20261120_161747_dcba,C7 magnet,control_log_and_video,"C7 magnet, clear",54,93,147,0.3673469387755102,160,25,3,results/video/processed_trials/20261120_161747_dcba__magnet_C7/crossings.csv
+20261120_195645_5b01,No magnet,control_log_and_video,No magnet,69,65,134,0.5149253731343284,160,25,3,results/video/processed_trials/20261120_195645_5b01__N165_est__no_magnet__tilt25deg/crossings.csv
+20261120_203851_409d,No magnet,control_log_and_video,No magnet,32,17,49,0.6530612244897959,160,25,3,results/video/processed_trials/20261120_203851_409d__N165_est__no_magnet__tilt25deg/crossings.csv
+20261120_210953_aafe,No magnet,control_log_and_video,No magnet,23,14,37,0.6216216216216216,160,25,3,results/video/processed_trials/20261120_210953_aafe__N165_est__no_magnet__tilt25deg/crossings.csv
+20261120_211412_04da,No magnet,control_log_and_video,No magnet,66,73,139,0.4748201438848921,160,25,3,results/video/processed_trials/20261120_211412_04da__N165_est__no_magnet__tilt25deg/crossings.csv
+20261120_213056_8a93,No magnet,control_log_and_video,No magnet,21,21,42,0.5,160,25,3,results/video/processed_trials/20261120_213056_8a93__N165_est__no_magnet__tilt25deg/crossings.csv
+20261120_213348_b8a4,No magnet,control_log_and_video,No magnet,74,72,146,0.5068493150684932,160,25,3,results/video/processed_trials/20261120_213348_b8a4__N165_est__no_magnet__tilt25deg/crossings.csv
+20261120_214125_b423,No magnet,control_log_and_video,No magnet,56,80,136,0.4117647058823529,160,25,3,results/video/processed_trials/20261120_214125_b423__N165_est__no_magnet__tilt25deg/crossings.csv
+20261120_214732_6de2,No magnet,control_log_and_video,No magnet,62,78,140,0.44285714285714284,160,25,3,results/video/processed_trials/20261120_214732_6de2__N165_est__no_magnet__tilt25deg/crossings.csv
+20261120_222311_16ca,C7 magnet,control_log_and_video,"C7 magnet, clear",68,62,130,0.5230769230769231,160,25,3,results/video/processed_trials/20261120_222311_16ca__N160_est__magnet_C7__tilt25deg/crossings.csv
+20261120_230138_58de,C7 magnet,control_log_and_video,"C7 magnet, clear",74,68,142,0.5211267605633803,160,25,3,results/video/processed_trials/20261120_230138_58de__N160_est__magnet_C7__tilt25deg/crossings.csv
+20261120_235943_2890,C7 magnet,control_log_and_video,"C7 magnet, retained",43,34,77,0.5584415584415584,160,25,3,results/video/processed_trials/20261120_235943_2890__N160_est__magnet_C7__tilt25deg/crossings.csv
+20261121_000340_2bbe,C7 magnet,control_log_and_video,"C7 magnet, clear",67,62,129,0.5193798449612403,160,25,3,results/video/processed_trials/20261121_000340_2bbe__N160_est__magnet_C7__tilt25deg/crossings.csv
+20261121_000638_7b86,C7 magnet,control_log_and_video,"C7 magnet, retained",52,68,120,0.43333333333333335,160,25,3,results/video/processed_trials/20261121_000638_7b86__N160_est__magnet_C7__tilt25deg/crossings.csv
+20261121_002735_a57c,C7 magnet,control_log_and_video,"C7 magnet, incomplete",50,94,144,0.3472222222222222,160,25,3,results/video/processed_trials/20261121_002735_a57c__N160_est__magnet_C7__tilt25deg/crossings.csv
+20261121_003210_0d10,C7 magnet,control_log_and_video,"C7 magnet, clear",17,9,26,0.6538461538461539,160,25,3,results/video/processed_trials/20261121_003210_0d10__N160_est__magnet_C7__tilt25deg/crossings.csv
+20261121_003357_2033,C7 magnet,control_log_and_video,"C7 magnet, incomplete",43,49,92,0.4673913043478261,160,25,3,results/video/processed_trials/20261121_003357_2033__N160_est__magnet_C7__tilt25deg/crossings.csv
+20261121_014017_40e1,C7 magnet,control_log_and_video,"C7 magnet, retained",85,30,115,0.7391304347826086,160,25,3,results/video/processed_trials/20261121_014017_40e1__N150_est__magnet_C7__tilt25deg/crossings.csv
+20261122_120454_d25a,No magnet,control_log_and_video,No magnet,20,19,39,0.5128205128205128,160,25,3,results/video/processed_trials/20261122_120454_d25a__N160_exact__no_magnet__tilt25deg/crossings.csv
+20261122_121113_b580,No magnet,control_log_and_video,No magnet,67,85,152,0.4407894736842105,160,25,3,results/video/processed_trials/20261122_121113_b580__N150_exact__no_magnet__tilt25deg/crossings.csv
+manual_C7_01,C7 magnet,experimenter_supplied_crossings_csv_only,not supplied,73,66,139,0.5251798561151079,160,25,3,results/video/manual-c7/trial_01/crossings.csv
+manual_C7_02,C7 magnet,experimenter_supplied_crossings_csv_only,not supplied,46,35,81,0.5679012345679012,160,25,3,results/video/manual-c7/trial_02/crossings.csv
+manual_C7_03,C7 magnet,experimenter_supplied_crossings_csv_only,not supplied,66,57,123,0.5365853658536586,160,25,3,results/video/manual-c7/trial_03/crossings.csv
+manual_C7_04,C7 magnet,experimenter_supplied_crossings_csv_only,not supplied,48,66,114,0.42105263157894735,160,25,3,results/video/manual-c7/trial_04/crossings.csv
+manual_C7_05,C7 magnet,experimenter_supplied_crossings_csv_only,not supplied,53,100,153,0.3464052287581699,160,25,3,results/video/manual-c7/trial_05/crossings.csv
+manual_C7_06,C7 magnet,experimenter_supplied_crossings_csv_only,not supplied,43,46,89,0.48314606741573035,160,25,3,results/video/manual-c7/trial_06/crossings.csv

@@ -1,0 +1,414 @@
+{
+  "generated_from": "Proposal Appendix A plus current processed and early CV trial records",
+  "unit_cell": {
+    "trials": 85,
+    "baseline_trials": 25,
+    "gated_trials": 60,
+    "branch_a_share_mean": 0.5413899011132843,
+    "branch_a_share_ci95": [
+      0.5348667379327379,
+      0.5479130642938308
+    ],
+    "split_t": 13.095572655362824,
+    "split_p_two_sided": 2.0062160220011238e-12,
+    "queue_slope_balls_per_mm": 1.089588772845953,
+    "queue_slope_ci95": [
+      1.0706126413655122,
+      1.1085649043263939
+    ],
+    "queue_centered_r2": 0.973647939356777,
+    "gate_branch_b_means": [
+      51.56,
+      103.5,
+      80.85,
+      71.5
+    ],
+    "gate_stored_means": [
+      0.0,
+      12.4,
+      37.3,
+      45.75
+    ]
+  },
+  "full_grid": {
+    "processed_records_including_early_and_duplicate_entries": 56,
+    "logged_unique_trials": 41,
+    "logged_baseline_trials": 10,
+    "logged_magnet_trials": 31,
+    "experimenter_corrected_loaded_balls_per_trial": 160,
+    "experimenter_corrected_tilt_angle_deg": 25,
+    "experimenter_corrected_feed_duration_s": 3,
+    "audited_logged_outcomes": {
+      "clear": 22,
+      "visible group": 14,
+      "incomplete ending": 5
+    },
+    "audited_c7_outcomes": {
+      "clear": 5,
+      "visible group": 3,
+      "incomplete ending": 2
+    },
+    "additional_c7_crossing_only_trials": 6,
+    "c7_and_baseline_crossing_comparison_trials": 26
+  },
+  "end_frame_audit": {
+    "method": "Manual inspection of the last available annotated network frame for each unique control-logged recording; this records visible multi-bead groups, not exact counts or magnetic causation.",
+    "exploratory_fisher_one_sided_p_settled": 0.0025439789066040454,
+    "exploratory_fisher_one_sided_p_incomplete_as_clear": 0.007525010663461165,
+    "visible_group_rate_difference": 0.5384615384615384,
+    "visible_group_rate_difference_newcombe_ci95": [
+      0.20553947482872847,
+      0.7124414646960878
+    ],
+    "test_note": "Fisher p-values describe an association in the recorded cohorts. Target corridor, time order and end-frame availability were not randomized; the p-values do not establish a causal magnetic effect.",
+    "settled_baseline_clear": 10,
+    "settled_magnet_clear": 12,
+    "settled_magnet_visible_group": 14,
+    "magnet_incomplete_endings": 5,
+    "incomplete_with_visible_group": 4,
+    "dense_groups_at_least_20_visible": 11,
+    "by_target": {
+      "No magnet": {
+        "clear": 10
+      },
+      "Magnet C3": {
+        "clear": 2,
+        "incomplete ending": 2,
+        "visible group": 3
+      },
+      "Magnet C6": {
+        "visible group": 5
+      },
+      "Magnet C7": {
+        "clear": 5,
+        "visible group": 3,
+        "incomplete ending": 2
+      },
+      "Magnet C8": {
+        "visible group": 3,
+        "clear": 2,
+        "incomplete ending": 1
+      },
+      "Other magnet": {
+        "clear": 3
+      }
+    },
+    "cv_corrections": [
+      "C7 run 20261121_003210_0d10: one CV circle is on a floor patch, with no visible bead group.",
+      "C8 run 20261120_231756_4f07: a multi-bead group is visible although CV returned zero circles."
+    ]
+  },
+  "corridor_target_comparison": {
+    "c6_visible_group": 5,
+    "c6_settled": 5,
+    "c7_visible_group": 3,
+    "c7_settled": 8,
+    "fisher_two_sided_p": 0.07536907536907538,
+    "shared_unweighted_edge_betweenness": 0.148148,
+    "interpretation": "C6 has a higher observed retention frequency than C7 despite equal simple unweighted edge betweenness. The corridor difference is a post hoc hypothesis, not an established result. Six later C7 crossing-only tables lack end-state labels and do not change these counts."
+  },
+  "c9_clear_case": {
+    "trial_id": "20261121_010057_885c",
+    "magnet_on": true,
+    "target": "C9",
+    "settled_clear": true,
+    "recorded_crossings": {
+      "C9": 16,
+      "C1": 67,
+      "C7": 54
+    },
+    "no_magnet_c9_median_crossings": 14.0,
+    "no_magnet_c9_range_crossings": [
+      1,
+      26
+    ],
+    "no_magnet_c1_median_crossings": 59.0,
+    "no_magnet_c7_median_crossings": 68.5,
+    "no_magnet_c9_below_c1_runs": 10,
+    "no_magnet_c9_below_c7_runs": 10,
+    "no_magnet_trials": 10,
+    "interpretation": "C9 recorded fewer crossings than C1 and C7 in all ten no-magnet runs. Its 16 events in the sole C9 magnet-on trial were near its baseline median of 14, and that trial cleared. Lower local traffic is a plausible explanation, but one C9 magnet-on run cannot establish a clog threshold or a C9-specific magnetic effect."
+  },
+  "processed_trial_clips": [
+    {
+      "trial_id": "20261120_214125_b423",
+      "file": "processed_trial_clips/01_20261120_214125_b423.mp4",
+      "title": "No magnet: clear",
+      "caption": "The network clears without the electromagnet.",
+      "stage": "12-corridor processed trial"
+    },
+    {
+      "trial_id": "20261121_010057_885c",
+      "file": "processed_trial_clips/02_20261121_010057_885c.mp4",
+      "title": "C9 magnet: clear",
+      "caption": "The magnet is on at C9, but no group remains at the settled ending.",
+      "stage": "12-corridor processed trial"
+    },
+    {
+      "trial_id": "20261121_003644_0b0e",
+      "file": "processed_trial_clips/03_20261121_003644_0b0e.mp4",
+      "title": "C6 magnet: retained",
+      "caption": "A visible multi-bead group remains at the settled ending.",
+      "stage": "12-corridor processed trial"
+    },
+    {
+      "trial_id": "20261120_231756_4f07",
+      "file": "processed_trial_clips/04_20261120_231756_4f07.mp4",
+      "title": "C8 magnet: retained",
+      "caption": "A visible multi-bead group remains at the settled ending.",
+      "stage": "12-corridor processed trial"
+    },
+    {
+      "trial_id": "20261120_230138_58de",
+      "file": "processed_trial_clips/05_20261120_230138_58de.mp4",
+      "title": "C7 magnet: clear",
+      "caption": "The magnet is on at C7, but the network clears.",
+      "stage": "12-corridor processed trial"
+    }
+  ],
+  "figures": [
+    {
+      "file": "figures/y-split.png",
+      "title": "Baseline split",
+      "caption": "Individual Y-junction trials, mean and 95% confidence interval."
+    },
+    {
+      "file": "figures/y-diversion.png",
+      "title": "Load redistribution",
+      "caption": "Branch B diversion and stored queue, mean \u00b1 sample SD."
+    },
+    {
+      "file": "figures/queue-size.png",
+      "title": "Queue scaling",
+      "caption": "All 60 gated trials with a proportional fit through zero."
+    },
+    {
+      "file": "figures/motion-map.png",
+      "title": "Corridor motion",
+      "caption": "Exploratory visible-motion metric; this is not bead flux."
+    },
+    {
+      "file": "figures/grid-audit.png",
+      "title": "Audited full-grid endings",
+      "caption": "Manual last-frame classification; incomplete endings are kept separate."
+    },
+    {
+      "file": "figures/retention.png",
+      "title": "Magnet-on versus no-magnet retention",
+      "caption": "Visible group frequency in settled recordings, with Wilson 95% intervals and an exploratory exact test."
+    },
+    {
+      "file": "figures/dense-clogs.png",
+      "title": "Dense retained groups",
+      "caption": "Conservative visual lower bound: at least 20 distinct beads in each of 11 settled recordings."
+    },
+    {
+      "file": "figures/c9-traffic.png",
+      "title": "C9 traffic context",
+      "caption": "In all ten no-magnet runs, C9 had fewer recorded crossings than C1 and C7. The sole C9 magnet-on trial was clear and had C9 traffic near its baseline median."
+    },
+    {
+      "file": "figures/c7-crossings.png",
+      "title": "C7 routing comparison \u00b7 26 crossing tables",
+      "caption": "Each dot is one trial. Six C7 trials have CSV data only; their video endings cannot be assessed."
+    }
+  ],
+  "visual_evidence": [
+    {
+      "file": "visual_evidence/BaselineFlow.mp4",
+      "kind": "video",
+      "stage": "Y-junction",
+      "title": "Baseline flow through both branches",
+      "caption": "Beads leave the hopper and travel through both open branches; the network clears by the end of the clip."
+    },
+    {
+      "file": "visual_evidence/Gaate3Blocked2.mp4",
+      "kind": "video",
+      "stage": "Y-junction",
+      "title": "Gate 3 queue and diversion",
+      "caption": "A queue remains in the gated branch while beads continue through the open branch. The clip visually demonstrates storage and diversion."
+    },
+    {
+      "file": "visual_evidence/Gate3BlockOpen.mp4",
+      "kind": "video",
+      "stage": "Y-junction",
+      "title": "Gate 3 queue release",
+      "caption": "The previously stored queue drains after the gate is opened."
+    },
+    {
+      "file": "visual_evidence/BaselineFlowSplit.png",
+      "kind": "image",
+      "stage": "Y-junction",
+      "title": "Baseline split still",
+      "caption": "Both branches carry visible beads during an open-network run."
+    },
+    {
+      "file": "visual_evidence/Gate3BlockedFlow.png",
+      "kind": "image",
+      "stage": "Y-junction",
+      "title": "Gate 3 blocked-flow still",
+      "caption": "A dense queue is visible on one branch while the other branch carries flow."
+    },
+    {
+      "file": "visual_evidence/clog(2).jpeg",
+      "kind": "image",
+      "stage": "12-corridor",
+      "title": "Upper-corridor accumulation \u00b7 overview",
+      "caption": "A dense retained group is visible in an upper corridor of the 12-corridor chassis."
+    },
+    {
+      "file": "visual_evidence/clog1.jpeg",
+      "kind": "image",
+      "stage": "12-corridor",
+      "title": "Upper-corridor accumulation \u00b7 close-up",
+      "caption": "Close view of the same type of dense multi-row accumulation near a junction."
+    },
+    {
+      "file": "visual_evidence/stable_arch.jpeg",
+      "kind": "image",
+      "stage": "12-corridor",
+      "title": "Outlet-junction accumulation \u00b7 close-up",
+      "caption": "Beads form a V-shaped retained group immediately upstream of the outlet throat."
+    },
+    {
+      "file": "visual_evidence/stable_arch1.jpeg",
+      "kind": "image",
+      "stage": "12-corridor",
+      "title": "Outlet-junction accumulation \u00b7 overview",
+      "caption": "A similar outlet-junction group is visible with the downstream return channel in view."
+    },
+    {
+      "file": "visual_evidence/stable_arch2.jpeg",
+      "kind": "image",
+      "stage": "12-corridor",
+      "title": "Side-corridor retained group",
+      "caption": "Beads remain along a side corridor and around a bend; this is a distinct retention location from the outlet throat."
+    },
+    {
+      "file": "visual_evidence/stable_arch3.jpeg",
+      "kind": "image",
+      "stage": "12-corridor",
+      "title": "Small junction accumulation",
+      "caption": "A small group of beads sits beside a central junction and corridor patch."
+    },
+    {
+      "file": "visual_evidence/stable_arch4.jpeg",
+      "kind": "image",
+      "stage": "12-corridor",
+      "title": "Side-corridor accumulation \u00b7 overview",
+      "caption": "A wider view of a retained group along a side corridor."
+    }
+  ],
+  "visual_evidence_note": "These clips and stills are qualitative demonstrations. Static photographs alone do not establish magnet state, cause, persistence time, trial ID, or exact bead counts. Exported video playback time is not necessarily experiment time.",
+  "visual_findings": [
+    "The Y-junction baseline clip shows both branches carrying beads and clearing; the Gate 3 clip shows a stored queue in one branch while the alternate branch continues carrying beads.",
+    "The gate-open clip shows the stored Gate 3 queue draining after release. This makes temporary storage and recovery visible, while the 85 trial rows supply the quantitative comparison.",
+    "The 12-corridor photographs show accumulation in an upper corridor, along side corridors, and at the outlet throat. These are different retention locations. Outlet-junction arches should be recorded separately from queues at a target magnet patch."
+  ],
+  "hypotheses": [
+    {
+      "id": "H0",
+      "question": "Is the Y-junction split exactly 50/50?",
+      "null": "Mean Branch A share = 50%",
+      "alternative": "Mean Branch A share \u2260 50%",
+      "test": "Two-sided one-sample t-test, n=25",
+      "status": "Reject equality; measured mean 54.1% (95% CI 53.5\u201354.8%)."
+    },
+    {
+      "id": "H7",
+      "question": "Does queue storage scale with blockage distance?",
+      "null": "The proportional fit is adequate (for the lack-of-fit check)",
+      "alternative": "The proportional fit has detectable lack of fit",
+      "test": "Through-origin slope and lack-of-fit check, three gate positions",
+      "status": "Observed slope 1.090 balls/mm; centred R\u00b2 0.974. Lack-of-fit p=0.40 does not reject proportionality; it does not prove an exact law."
+    },
+    {
+      "id": "Full grid",
+      "question": "Does energizing the magnet increase visible retention?",
+      "null": "Retention probability with magnet \u2264 no-magnet probability",
+      "alternative": "Retention probability with magnet > no-magnet probability",
+      "test": "Exploratory one-sided Fisher exact comparison of visually audited settled endings",
+      "status": "Visible groups: 14/26 magnet versus 0/10 no magnet (p=0.0025). Association only: target and trial order were not randomized."
+    },
+    {
+      "id": "H1/H2",
+      "question": "Does field strength change clogging, and does the process cease to be memoryless?",
+      "null": "No field effect; Weibull shape k=1",
+      "alternative": "Throughput falls with field; k>1 above a boundary",
+      "test": "Field sweep and escape-count survival analysis",
+      "status": "Untested: no calibrated multi-strength sweep or sufficient escape counts."
+    },
+    {
+      "id": "C6/C7",
+      "question": "Does targeting C6 yield more visible retention than targeting C7?",
+      "null": "The two target corridors have the same visible-retention probability",
+      "alternative": "Their visible-retention probabilities differ",
+      "test": "Exploratory two-sided Fisher exact test of settled end frames",
+      "status": "C6 5/5 versus C7 3/8; p=0.075. Post hoc and not statistically established."
+    },
+    {
+      "id": "C9 traffic",
+      "question": "Did low traffic through C9 explain its clear magnet-on ending?",
+      "null": "C9 traffic does not change clog probability",
+      "alternative": "Lower C9 traffic reduces clog probability",
+      "test": "Matched repeated C9 trials with local crossing counts and end-state labels",
+      "status": "Untested with one C9 magnet-on trial. It ended clear with 16 recorded C9 crossings; local traffic was lower than in C1 and C7, but a clog threshold was not measured."
+    },
+    {
+      "id": "H3/H5",
+      "question": "Does buffered flow predict failure timing and order better than unbuffered models?",
+      "null": "No improvement in predictive accuracy",
+      "alternative": "Buffered model predicts better",
+      "test": "Predeclared model predictions versus held-out cascades",
+      "status": "Untested: validated corridor flux and failure timestamps are still needed."
+    },
+    {
+      "id": "C7 routing",
+      "question": "Does the C7 magnet increase the fraction entering C1?",
+      "null": "Mean C1 crossing share is the same with and without the C7 magnet",
+      "alternative": "Mean C1 crossing share differs",
+      "test": "Two-sided trial-level permutation test, 16 C7 versus 10 no-magnet trials",
+      "status": "No detected shift: 50.1% versus 50.8%; p=0.844. CSV-only trial provenance and crossing coverage limit interpretation."
+    }
+  ],
+  "limitations": [
+    "On 2026-11-22 the experimenter corrected all recorded 12-corridor trials to exactly 160 loaded balls, 25\u00b0 tilt, and 3 s feeding. Original logged values are preserved in pre_correction fields; historical filenames retain their original text.",
+    "C6 versus C7 retention was compared after observing the corridor results; the two-sided p-value is 0.075, and target-specific fields/gaps were not independently documented.",
+    "Retained-circle candidates have not been validated against labeled dense-clog frames.",
+    "The manual audit records a visible bead group in the last available frame; incomplete endings do not establish a settled final state.",
+    "Current trials do not support a Weibull fit or a Motter\u2013Lai versus DC versus buffered-model ranking.",
+    "The proposal describes a 40\u00b0 and 12-coil design; the built full-grid trials used 25\u00b0 and one movable magnet.",
+    "Six manually supervised C7 runs are supplied as crossings CSV only, with no source MP4 or end-frame classification. They contribute to routing-event comparison, not retention or video-audit counts.",
+    "C1+C7 crossing-event totals differ from the 160-ball input in both cohorts, so C1 share is a ratio of recorded events, not a verified whole-batch route fraction."
+  ],
+  "c7_crossing_comparison": {
+    "measure": "Mean trial-level C1 / (C1 + C7) crossing-event share",
+    "no_magnet_n": 10,
+    "logged_c7_n": 10,
+    "manual_c7_n": 6,
+    "total_c7_n": 16,
+    "no_magnet_mean": 0.507950951344335,
+    "logged_c7_mean": 0.5130295474350757,
+    "manual_c7_mean": 0.4800450640482526,
+    "combined_c7_mean": 0.500660366165017,
+    "difference_percentage_points": -0.7290585179318021,
+    "permutation_p_two_sided": 0.8444057779711102,
+    "bootstrap_95ci_difference_percentage_points": [
+      -7.604228936594587,
+      5.973512576539399
+    ],
+    "sensitivity_excluding_two_logged_incomplete_c7_mean": 0.5139965951478731,
+    "new_trial_c1_shares": [
+      0.5251798561151079,
+      0.5679012345679012,
+      0.5365853658536586,
+      0.42105263157894735,
+      0.3464052287581699,
+      0.48314606741573035
+    ],
+    "source_note": "Six experimenter-supplied crossing tables have no linked MP4, control log or end-frame label. The supplied settings (160 beads, 25 degrees, 3-second feed, C7 magnet) are reported by the experimenter and cannot be independently checked from this CSV.",
+    "interpretation": "The added crossings do not show a reproducible increase in C1 share when the C7 magnet is on. The confidence interval includes increases and decreases. This does not prove zero effect or rule out brief rerouting during a clog.",
+    "csv_file": "c7_crossing_comparison_26_trials.csv",
+    "figure_file": "figures/c7-crossings.png"
+  }
+}
